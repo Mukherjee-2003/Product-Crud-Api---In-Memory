@@ -1,0 +1,49 @@
+{
+  "swaggerDefinition": {
+  "openapi": "3.0.0",  
+    "info": {
+      "title": "Swagger Api learning",
+      "version": "1.0.0",
+      "description": "Product API documentation",
+      "contact": {
+        "name": "webskitters Academy"
+      },
+      "servers": [
+        {
+          "url": "http://localhost:8000"
+        },
+        {
+          "url": "http://localhost:3000"
+        }
+      ]
+    },
+    "tags": [
+      {
+        "name": "Product",
+        "description": "Product CRUD API"
+      },
+      {
+        "name": "Auth restful API",
+        "description": "Auth API"
+      }
+    ],
+    "schemes": ["http","https"],
+    "securityDefinitions": {
+      "bearerAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Authorization",
+        "description": "Bearer token needed to access this API"
+      }
+    },
+    "security": [
+      {
+        "bearerAuth": []
+      }
+    ]
+  },
+  "apis": [
+    "app.js",
+    "./app/routes/*.js"
+  ]
+}
